@@ -982,4 +982,27 @@
     "white": "#000000",
     "yellow": "#F0AA0B"
 },
+  {
+    "name": "Clear Paper",
+    "background": "#FAF7F0",
+    "foreground": "#1A1713",
+    "cursorColor": "#1A1713",
+    "selectionBackground": "#F5E08C",
+    "black": "#1A1713",
+    "red": "#891919",
+    "green": "#095225",
+    "yellow": "#594300",
+    "blue": "#0A3C8C",
+    "purple": "#6B1A63",
+    "cyan": "#004D61",
+    "white": "#3D372F",
+    "brightBlack": "#4A4239",
+    "brightRed": "#8B171C",
+    "brightGreen": "#095227",
+    "brightYellow": "#5A4300",
+    "brightBlue": "#13419A",
+    "brightPurple": "#781E72",
+    "brightCyan": "#004D62",
+    "brightWhite": "#26221C"
+  }
 ]
